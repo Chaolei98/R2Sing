@@ -1,6 +1,6 @@
 # R²Sing
 
-**One Voice, Unlimited Singing — Zero-Shot Speech-Based Singing Voice Cloning**
+**[One Voice, Unlimited Singing — Zero-Shot Speech-Based Singing Voice Cloning](https://arxiv.org/abs/2612.10275)** (AAAI 2027)
 
 R²Sing generates a 30-second stereo song from a speech recording, lyrics and a style caption. It uses frozen ACE-Step 1.5 XL-SFT and updates the timbre condition during inference. It requires no target-speaker singing, melody score or fine-tuning.
 
@@ -140,3 +140,11 @@ The output is named `<prompt_id>.wav`. Remove `--limit 1` and choose a new outpu
 ## Credits
 
 R²Sing uses [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) and [GTSinger](https://arxiv.org/abs/2409.13832). See the upstream [MIT notice](licenses/ACE-Step-MIT.txt) and [Apache 2.0 terms](licenses/Apache-2.0.txt). Consult the original providers for model and data usage conditions. Use only authorized recordings and lyrics.
+
+```
+@article{han2026one,
+  title={One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning},
+  author={Han, Chaolei and Wang, Hongsong and Zhang, Lei and Gui, Jie},
+  journal={AAAI Conference on Artificial Intelligence},
+  year={2027}
+}
